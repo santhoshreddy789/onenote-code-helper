@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Format syntax-highlighted code for OneNote on Mac. A free-standing, offline browser tool.">
+  <title>OneNote Code Helper for Mac</title>
+  <!-- BUILD:LICENSE -->
+  <!-- BUILD:CSS -->
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <div class="masthead">
+        <span class="mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="eyebrow">OneNote Code Helper</span>
+        <span class="offline">Works offline</span>
+      </div>
+      <h1>Code in color.<br class="headline-break"> Made for <em>Mac.</em></h1>
+      <p>Pick a language, paste your code, and copy it into OneNote on Mac.</p>
+    </header>
+
+    <section class="workspace" aria-label="Code formatter">
+      <div class="language-bar" role="group" aria-labelledby="language-label">
+        <span id="language-label" class="eyebrow">Language</span>
+        <div id="languages" class="languages"></div>
+      </div>
+
+      <div class="panels">
+        <section class="panel source" aria-labelledby="source-label">
+          <div class="panel-heading">
+            <h2><label id="source-label" for="source-code">Your code</label></h2>
+            <span id="mode" class="mode"></span>
+          </div>
+          <div class="panel-tools source-tools">
+            <button type="button" class="text-button" id="load-sample">Load sample</button>
+            <button type="button" class="text-button" id="clear">Clear</button>
+            <button type="button" class="text-button undo" id="undo" hidden>Undo</button>
+          </div>
+          <textarea id="source-code" aria-describedby="source-hint" placeholder="Paste or type your code here…" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea>
+          <div class="panel-foot">
+            <p id="source-hint">Pasting replaces the sample.</p>
+            <span id="line-count" class="line-count"></span>
+          </div>
+        </section>
+
+        <section class="panel output" aria-labelledby="preview-label">
+          <div class="panel-heading">
+            <h2 id="preview-label">Preview</h2>
+            <button type="button" class="copy-button" id="copy" aria-keyshortcuts="Meta+Enter Control+Enter" title="Copy for OneNote (⌘ Enter or Ctrl+Enter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span>Copy for OneNote</span>
+            </button>
+          </div>
+          <div class="panel-tools format-options" role="group" aria-label="Copy formatting">
+            <label><input id="line-numbers" type="checkbox"> Line numbers</label>
+            <label><input id="background" type="checkbox"> Tinted background</label>
+          </div>
+          <div class="preview-frame">
+            <div id="preview" tabindex="0" role="region" aria-label="Formatted code"></div>
+            <p id="empty-preview" hidden>Your formatted code will appear here.</p>
+          </div>
+          <div class="panel-foot output-foot">
+            <div>
+              <p id="copy-status" role="status" aria-atomic="true"></p>
+              <p id="paste-hint">Paste in OneNote with <kbd>⌘</kbd> <kbd>V</kbd>.</p>
+            </div>
+            <button type="button" class="text-button" id="select-preview" hidden>Select preview</button>
+          </div>
+        </section>
+      </div>
+      <noscript><p class="noscript">Enable JavaScript in your browser to use this formatter.</p></noscript>
+    </section>
+
+    <footer class="footer">
+      <p><span class="privacy-dot" aria-hidden="true"></span>No uploads. No account.</p>
+      <p>OneNote may change spacing or drop the background when pasting.</p>
+    </footer>
+    <p id="edit-status" class="sr-only" role="status" aria-atomic="true"></p>
+  </main>
+  <!-- BUILD:JS -->
+</body>
+</html>
