@@ -2,7 +2,7 @@
 
 Paste syntax-highlighted code into Microsoft OneNote on Mac. No installation, account, or uploads.
 
-**[Open the app](https://santhoshreddy789.github.io/onenote-code-helper/)**
+**[Open the app](https://santhoshreddy789.github.io/onenote-code-highlighter-mac/)**
 
 **Use it offline:** Open [`index.html`](index.html) on GitHub, click **Download raw file**, then open the downloaded file in your browser.
 
